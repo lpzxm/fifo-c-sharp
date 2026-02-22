@@ -1,0 +1,10 @@
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\bin\Debug\SistemaTurnosFarmacia.exe.config
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\bin\Debug\SistemaTurnosFarmacia.exe
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\bin\Debug\SistemaTurnosFarmacia.pdb
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.csproj.AssemblyReference.cache
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.Form1.resources
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.Properties.Resources.resources
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.csproj.GenerateResource.cache
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.csproj.CoreCompileInputs.cache
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.exe
+C:\Users\ja044\Desktop\SistemaTurnosFarmacia\obj\Debug\SistemaTurnosFarmacia.pdb
