@@ -35,9 +35,7 @@
             this.btnMostrar = new System.Windows.Forms.Button();
             this.panelDibujo = new System.Windows.Forms.Panel();
             this.SuspendLayout();
-            // 
-            // lblNombre
-            // 
+            
             this.lblNombre.AutoSize = true;
             this.lblNombre.Location = new System.Drawing.Point(33, 37);
             this.lblNombre.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);

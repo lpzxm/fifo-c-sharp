@@ -17,7 +17,6 @@ namespace SistemaTurnosFarmacia
             final = null;
         }
 
-        // ENCOLAR (agrega al final)
         public void Encolar(string turno, string nombre)
         {
             Nodo nuevo = new Nodo(turno, nombre);
@@ -34,7 +33,6 @@ namespace SistemaTurnosFarmacia
             }
         }
 
-        // DESENCOLAR (quita el primero - FIFO)
         public string Desencolar()
         {
             if (frente == null)
@@ -49,7 +47,6 @@ namespace SistemaTurnosFarmacia
             return nombre;
         }
 
-        // MOSTRAR TODOS
         public string MostrarTodos()
         {
             StringBuilder sb = new StringBuilder();
