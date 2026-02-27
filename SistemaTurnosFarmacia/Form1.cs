@@ -95,15 +95,12 @@ namespace SistemaTurnosFarmacia
 
             while (actual != null)
             {
-                // Fondo del rectángulo
                 Brush fondo = Brushes.LightSkyBlue;
 
                 g.FillRectangle(fondo, x, y, ancho, alto);
 
-                // Borde grueso
                 g.DrawRectangle(new Pen(Color.DarkBlue, 2), x, y, ancho, alto);
 
-                // Texto centrado
                 StringFormat sf = new StringFormat();
                 sf.Alignment = StringAlignment.Center;
                 sf.LineAlignment = StringAlignment.Center;
@@ -114,7 +111,6 @@ namespace SistemaTurnosFarmacia
                 g.DrawString(actual.Turno, fontTurno, Brushes.DarkBlue, rectTurno, sf);
                 g.DrawString(actual.Nombre, fontNombre, Brushes.Black, rectNombre, sf);
 
-                // Flecha profesional
                 if (actual.Siguiente != null)
                 {
                     Pen pen = new Pen(Color.Black, 2);
